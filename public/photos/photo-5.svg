@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04122b" />
+      <stop offset="55%" stop-color="#0a2b57" />
+      <stop offset="100%" stop-color="#0e5478" />
+    </linearGradient>
+    <radialGradient id="glow5" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg5)" />
+  <rect width="800" height="600" fill="url(#glow5)" />
+  <path d="M0,470 L130,360 L240,420 L390,305 L530,410 L660,335 L800,445 L800,600 L0,600 Z" fill="#071d40" opacity="0.7" />
+  <rect x="28" y="28" width="744" height="544" rx="24" fill="none" stroke="#7dd3fc" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="8 8" />
+  <text x="400" y="245" text-anchor="middle" font-size="64">💙</text>
+  <text x="400" y="320" text-anchor="middle" fill="#e0f2fe" font-family="Georgia, serif" font-size="34" font-weight="600">Photo Placeholder #5</text>
+  <text x="400" y="365" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="20" opacity="0.88">Replace with real photograph in public/photos/</text>
+</svg>
