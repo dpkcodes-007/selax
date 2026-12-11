@@ -25,7 +25,7 @@ export const FINALE_MESSAGE: FinaleMessageConfig = {
 export const SECRET_EASTER_EGG_CONFIG: SecretEggConfig = {
   badge: 'Hidden Blue Heart',
   title: 'For You, Selax 💙',
-  message: `So today isn't about cake or candles or a website full of blue hearts, although yes, I built you a whole universe because even a small message beside a photo could never hold everything you are to me. Today is about saying it out loud. You are one of the great, rare, unrepeatable people of my life. Not for what you do for me, but for who you are when no one's watching. The kindness you think no one notices, the softness behind your humour, the way you love people carefully, fiercely, completely.
+  message: `So today isn't about cake or candles or a website full of blue hearts, although yes, I built you a whole universe because even a small message beside a photo could never hold everything you are to me. Today is about saying it out loud. You are one of the great, rare, unrepeatable people of my life. Not for what you do for me, but for who you are when no one's watching. I admire your kindness, your humor, and how much you care for others.
 I hope this year is gentle with you. And on the days it isn't, remember there's a person on the other side of this screen, and of your life, who is always, always glad you exist.
 Happy birthday, Selax. The world is better because you're in it. Mine especially.
 Forever your headache 💙`,
