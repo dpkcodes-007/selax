@@ -465,7 +465,7 @@ export function PersonalLetterScreen({
                 whileTap={{ scale: 0.97 }}
                 className="cursor-pointer rounded-full bg-gradient-to-r from-sky-500 via-cyan-500 to-blue-500 px-5 py-2 text-center text-xs font-semibold tracking-wide text-white shadow-[0_8px_24px_rgba(14,165,233,0.35)] transition-shadow hover:shadow-[0_10px_30px_rgba(14,165,233,0.5)] focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 sm:text-sm"
               >
-                Final Surprise
+                Final Slide
               </motion.button>
             </motion.div>
           </motion.article>
