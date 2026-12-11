@@ -5,7 +5,7 @@
  *
  * Separate paragraphs with a blank line.
  */
-export const BIRTHDAY_LETTER_TEXT = `My dearest Selax 🤍
+export const BIRTHDAY_LETTER_TEXT = `My dearest Selax 💙
 
 Today is all about celebrating you and the wonderful person you are.
 
